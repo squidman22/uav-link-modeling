@@ -16,7 +16,7 @@ I am doing this project to learn more about communications and what it may be li
 
 ### Part 1: Clean constellation
 
-![Clean QPSK constellation](constellation.png)
+![Clean QPSK constellation](milestone1-qpsk/constellation.png)
 
 Random bits are grouped into pairs, and each pair is mapped to one of four complex points. The first bit sets the real part (I) and the second bit sets the imaginary part (Q), using 0 → +1 and 1 → −1.
 
@@ -28,7 +28,7 @@ Gray coding assigns bit labels so that any two neighboring points differ by only
 
 ### Part 2: BER curve
 
-![QPSK BER curve](ber_curve.png)
+![QPSK BER curve](milestone1-qpsk/ber_curve.png)
 
 **What does the plot show?**
 The dots show the simulated bit error rate while the line shows the theoretical bit error rate over an increasing Eb/N0. With a higher Eb/N0, each bit stands out more clearly from the noise, so there are fewer errors. From 0 to 8 dB, the simulated BER is closely aligned with the theoretical BER.
