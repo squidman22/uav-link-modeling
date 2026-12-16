@@ -1,6 +1,6 @@
 # UAV Link Project
 
-Building an end-to-end model of a UAV-to-ground datalink. On the PHY layer, I will write a QPSK modem in PYton and validate its BER performance over an AWGN channel against
+Building an end-to-end model of a UAV-to-ground datalink. On the PHY layer, I will write a QPSK modem in Python and validate its BER performance over an AWGN channel against
 theoretical curves. Then, I will build a link budget, including free-space path loss, receiver noise floor and radio horizon, to find the altitude-range envelope
 where the link closes. On the network side, I will use ns-3 to simulate a UAV relay network and will compare proactive (OLSR) and reactive (AODV) MANET routing under mobility,
 measuring packt deliver ratio and end-to-end latency. Then, I will integrate it end to end, rebuilding the modem as a GNU Radio flowgraph with a channel model (noise, frequency,
